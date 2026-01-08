@@ -1,0 +1,6 @@
+<resources>
+    <declare-styleable name="ImageAdView">
+        <attr name="placement" format="string"/>
+        <attr name="autoLoad" format="boolean"/>
+    </declare-styleable>
+</resources>
